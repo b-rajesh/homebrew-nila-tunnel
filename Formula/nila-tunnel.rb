@@ -5,21 +5,21 @@ class NilaTunnel < Formula
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/b-rajesh/nila-releases/releases/download/v0.8.1/nila-tunnel-aarch64-apple-darwin.tar.xz"
-      sha256 "a9ecb69c468521e9edbe4cff9946cc87243b5022d82b2612612dba1d12f69e66"
+      sha256 "5ff2d98bbdf5795b1d05df99f7f7f0f9acca23e8b4b31135bc4420b7d3777734"
     end
     if Hardware::CPU.intel?
       url "https://github.com/b-rajesh/nila-releases/releases/download/v0.8.1/nila-tunnel-x86_64-apple-darwin.tar.xz"
-      sha256 "18d2ca7a7daddc85f568daaa66a0877edf1873d47119c10d18b36ab7b76b18bd"
+      sha256 "cd8cb3bb1af6bfba827de0df6a3792b735c7c701c531e863ea3a69a84cb383ea"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
       url "https://github.com/b-rajesh/nila-releases/releases/download/v0.8.1/nila-tunnel-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "570035d52b331cd9335945cbee3235fbae2a68faaf59cca2d8d802478c31e2e3"
+      sha256 "826563d76b44f22717e90fad17ac8cf7dd8d77f52de6ff16ce94b26446e40503"
     end
     if Hardware::CPU.intel?
       url "https://github.com/b-rajesh/nila-releases/releases/download/v0.8.1/nila-tunnel-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9c9de0f19c031080e92bdc64b4e3afb4dbb385b975e8567ec3eb8d05cec501ce"
+      sha256 "fe569346eef47cf31d5d0601ffb305baad4bf1f8061d72f40133451fd34157d5"
     end
   end
   license "MIT"

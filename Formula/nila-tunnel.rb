@@ -1,25 +1,25 @@
 class NilaTunnel < Formula
   desc "A simple command-line tool to make local development easier with clean domains and automatic SSL."
   homepage "https://github.com/b-rajesh/nila-releases"
-  version "0.8.0"
+  version "0.8.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/b-rajesh/nila-releases/releases/download/v0.8.0/nila-tunnel-aarch64-apple-darwin.tar.xz"
-      sha256 "45493474fc2c00309d73268fee75061a6bd167337af112e2d2632c3974132182"
+      url "https://github.com/b-rajesh/nila-releases/releases/download/v0.8.1/nila-tunnel-aarch64-apple-darwin.tar.xz"
+      sha256 "a9ecb69c468521e9edbe4cff9946cc87243b5022d82b2612612dba1d12f69e66"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/b-rajesh/nila-releases/releases/download/v0.8.0/nila-tunnel-x86_64-apple-darwin.tar.xz"
-      sha256 "99e773941c66cdbc22aee70456797832793fbf022fa72a806cd85649e7a2b256"
+      url "https://github.com/b-rajesh/nila-releases/releases/download/v0.8.1/nila-tunnel-x86_64-apple-darwin.tar.xz"
+      sha256 "18d2ca7a7daddc85f568daaa66a0877edf1873d47119c10d18b36ab7b76b18bd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/b-rajesh/nila-releases/releases/download/v0.8.0/nila-tunnel-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "034a7ae485c7a71bbd47d80eaeb296a8c3c8bfad23d08e612161d9faa9d1e7b3"
+      url "https://github.com/b-rajesh/nila-releases/releases/download/v0.8.1/nila-tunnel-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "570035d52b331cd9335945cbee3235fbae2a68faaf59cca2d8d802478c31e2e3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/b-rajesh/nila-releases/releases/download/v0.8.0/nila-tunnel-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "aaa29bf0a1ac4990a548c594eeaba28cffd237a980e77f92d9f78826e86e8522"
+      url "https://github.com/b-rajesh/nila-releases/releases/download/v0.8.1/nila-tunnel-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9c9de0f19c031080e92bdc64b4e3afb4dbb385b975e8567ec3eb8d05cec501ce"
     end
   end
   license "MIT"
